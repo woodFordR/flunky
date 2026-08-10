@@ -1,21 +1,19 @@
 """
 File containing settings for Duck application.
 """
+
 # yapf: disable
 import os
-import sys
 import pathlib
+import sys
 
-from duck.html.components.utils.include import (
-    BUILTIN_COMPONENTS,
-    components_include,
-)
+from duck.csp import csp_nonce_flag
 from duck.etc.middlewares import middlewares
 from duck.etc.normalizers import normalizers
+from duck.html.components.utils.include import (BUILTIN_COMPONENTS,
+                                                components_include)
 from duck.secrets import DUCK_SECRET
 from duck.storage import BaseDir
-from duck.csp import csp_nonce_flag
-
 
 # Base directory where the Duck application is running from
 BASE_DIR: str | pathlib.Path = BaseDir()

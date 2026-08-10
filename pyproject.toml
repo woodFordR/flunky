@@ -13,6 +13,7 @@ dependencies = [
   "pydantic[email,timezone]>=2.13.4",
   "pymdown-extensions>=11.0.1",
   "requests",
+  "rich>=15.0.0",
 ]
 
 [dependency-groups]
@@ -22,7 +23,6 @@ dev = [
     "pytest-cov>=7.1.0",
     "mypy",
     "debugpy>=1.8.21",
-    "rich>=15.0.0",
 ]
 
 [project.urls]

@@ -1,0 +1,61 @@
+# python generated files
+
+*$py.class
+*.egg-info
+*.py[cod]
+.duck/
+.ducksight
+.ipc
+.processes.json
+.pytest_cache/
+__pycache__/
+build/
+dist/
+duckframework.egg-info/
+testing/assets/
+wheels/
+
+.env.local/
+.envrc
+.env/
+.venv/
+ENV/
+env.bak/
+env/
+venv/
+venv.bak/
+
+# mk, ruff
+*site/*
+/site
+.ruff_cache/
+.ruff_cache/*
+
+# test, temp & files
+tmp/
+Thumbs.db
+.vscode/
+.idea/
+.DS_Store
+*.swo
+*.swp
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# UV
+uv.lock
+
+# logs
+*.log
+*.logs

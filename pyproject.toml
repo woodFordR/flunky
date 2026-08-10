@@ -1,0 +1,56 @@
+[project]
+name = "flunky"
+version = "0.1.0"
+author = {name = "Adam Kaewell", email = "adam@kaewell.com"}
+description = "An amazing webapp that handles grunt work."
+requires-python = ">=3.14"
+dependencies = [
+  "duckframework>=2.2.0",
+  "logfire>=4.40.0",
+  "mkdocs-material>=9.7.7",
+  "mkdocs>=1.6.1",
+  "psycopg2",
+  "pydantic[email,timezone]>=2.13.4",
+  "pymdown-extensions>=11.0.1",
+  "requests",
+]
+
+[dependency-groups]
+dev = [
+    "coverage>=7.15.4",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "mypy",
+    "debugpy>=1.8.21",
+    "rich>=15.0.0",
+]
+
+[project.urls]
+Homepage = "https://localhost:"
+Documentation = "https://localhost:"
+Repository = "https://github.com/*/flunky.git"
+
+[project.scripts]
+flunky-cli = "web:main_cli"
+
+[development]
+system = []
+
+# [sync]
+# Pin sudo behaviour (optional — auto-detected by default)
+# true  = always use sudo for system installs
+# false = never use sudo (e.g. already root inside a container)
+# use_sudo = true
+
+# [overrides]
+# Override the resolved package name for a specific backend.
+#
+# [overrides.mypackage]
+# apt    = "libmypackage-dev"
+# brew   = "mypackage"
+# pacman = "mypackage"
+
+# [build-system]
+# requires = ["uv_build >= 0.12.1, <0.13.0"]
+# build-backend = "uv_build"
+

@@ -1,6 +1,6 @@
 from duck.contrib.websockets import WebSocketView
 from duck.urls import path
-from views import home_view
+from views import HomeView
 
 
 class SomeWebSocket(WebSocketView):
@@ -12,6 +12,6 @@ class SomeWebSocket(WebSocketView):
 
 
 urlpatterns = [
-    path("/", home_view, name="home", methods=["GET"]),
+    path("/", HomeView, name="home", methods=["GET"]),
     path("/some_endpoint", SomeWebSocket, name="some_ws_endpoint"),
 ]

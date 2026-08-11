@@ -1,0 +1,14 @@
+{% for iname, idata in interfaces.items() %}
+  <hr />
+  interface {{ iname }}
+  description {{ idata.description }}
+  {% if idata.ipv4_address is defined %}
+    ip address {{ idata.ipv4_address }}
+    <hr />
+  {% endif %}
+{% endfor %}
+
+streamer motd ^
+{% include 'extras/streamer.j2' %}
+^
+

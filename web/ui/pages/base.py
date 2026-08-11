@@ -5,7 +5,7 @@ Base page. Handles shared layout, theme.
 from duck.html.components.container import FlexContainer
 from duck.html.components.page import Page
 
-from web.ui.templates.layout import global_theme_style
+from web.ui.components.layout import global_theme_style
 
 
 class BasePage(Page):

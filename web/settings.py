@@ -49,6 +49,7 @@ URLPATTERNS_MODULE: str = "web.urls"
 BLUEPRINTS: list[str] = [
     "duck.etc.blueprints.essentials.blueprint.MediaFiles",
     "duck.etc.blueprints.essentials.blueprint.StaticFiles",
+    "web.dashboard.blueprint.Dashboard",
 ]
 
 

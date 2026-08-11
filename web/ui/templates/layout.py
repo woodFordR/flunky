@@ -14,7 +14,7 @@ def global_theme_style():
         }
 
         body {
-            background-color: var(--bg-primary);
+            background-color: var(--secondary-accent);
             color: var(--text-primary);
             font-family: blinker-black;
             margin: 0;

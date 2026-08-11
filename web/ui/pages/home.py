@@ -50,7 +50,9 @@ class HomePage(BasePage):
                 "flex-direction": "column;",
                 "align-items": "center;",
                 "justify-content": "center;",
-                "padding": "20px;",
+                "font-weight": "900;",
+                "font-size": "2.4rem;",
+                "padding": "0;",
             }
         )
 
@@ -58,7 +60,7 @@ class HomePage(BasePage):
         self.heading = to_component(
             "🫟 Flunky 🪏", "h1", color="var(--text-primary)"
         )
-        self.heading.style["font-size"] = "4.0rem;"
+
         self.container.add_child(self.heading)
 
         # Add label showing live counter
@@ -71,7 +73,9 @@ class HomePage(BasePage):
         self.btn = Button(text="Increment")
         self.btn.color = "var(--text-primary)"
         self.btn.bg_color = "var(--accent-color)"
-        self.btn.style.update({"padding": "20px;", "font-size": "1.4rem;"})
+        self.btn.style.update(
+            {"padding": "20px;", "font-size": "1.4rem;", "font-weight": "900;"}
+        )
 
         # Bind button to increment counter
         self.btn.bind(

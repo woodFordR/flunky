@@ -141,6 +141,10 @@ ASGI: str = "duck.http.core.asgi.ASGI"
 ASYNC_HANDLING: bool = False
 
 
+# Enable Dashboard at '/dashboard'
+ENABLE_DASHBOARD: bool = True
+
+
 # Template Lively HTML Components
 # Components to include in templates.
 # Uncomment to enable default builtin components or add yours!
